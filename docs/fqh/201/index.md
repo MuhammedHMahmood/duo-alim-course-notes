@@ -35,3 +35,5 @@ Fiqh 201
 | [Nov 14, 2026](2026-11-14.md) | Shrouding |
 | [Nov 18, 2026](2026-11-18.md) | Two major topics from Imam ... |
 | [Nov 21, 2026](2026-11-21.md) | Imam Quduri's arrangement o... |
+| [Nov 25, 2026](2026-11-25.md) | Baqar |
+| [Nov 28, 2026](2026-11-28.md) | Three main topics: (1) Zaka... |
