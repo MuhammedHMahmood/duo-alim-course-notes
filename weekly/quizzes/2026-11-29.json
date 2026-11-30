@@ -1,0 +1,201 @@
+{
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-29",
+ "sections": [
+  {
+   "title": "Nahw 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "A تابع receives its I'rab not from a direct عامل but by following its متبوع. What is this type of I'rab called?",
+     "options": [
+      "إعراب محلي",
+      "إعراب أصلي",
+      "إعراب تقديري",
+      "إعراب تبعي"
+     ],
+     "answer": 3,
+     "explanation": "When a تابع follows its متبوع in I'rab, this is called إعراب تبعي — as opposed to إعراب أصلي, which is assigned directly by a عامل."
+    },
+    {
+     "type": "concept",
+     "question": "النعت Type 1 must agree with its مَوصوف in how many things?",
+     "options": [
+      "7",
+      "4",
+      "10",
+      "5"
+     ],
+     "answer": 2,
+     "explanation": "النعت Type 1 must agree in all 10 things: I'rab (3), definiteness (2), number (3), and gender (2)."
+    },
+    {
+     "type": "concept",
+     "question": "When making عطف on a ضمير مجرور, what is grammatically required?",
+     "options": [
+      "Repeat the حرف الجر before the معطوف",
+      "Omit the حرف الجر to avoid repetition",
+      "Insert a ضمير منفصل as a فصل before the معطوف",
+      "Place the معطوف directly before the ضمير"
+     ],
+     "answer": 0,
+     "explanation": "عطف on a ضمير مجرور requires repeating the حرف الجر — the particle must be re-stated before the معطوف."
+    },
+    {
+     "type": "vocab",
+     "question": "What is الفصل in the context of عطف النسق?",
+     "options": [
+      "The rule requiring full agreement between نعت and مَوصوف",
+      "The repeated عامل used in عطف على معمولَي عاملين",
+      "The conjunction particle used to link two nouns",
+      "The separator inserted to permit عطف on a ضمير مُتَّصِل"
+     ],
+     "answer": 3,
+     "explanation": "الفصل is a ضمير منفصل inserted as a separator to enable عطف on a connected pronoun (ضمير مُتَّصِل), as in ضَرَبْتُ أَنَا وَزَيْدٌ."
+    },
+    {
+     "type": "vocab",
+     "question": "Which term refers to conjunctive following achieved through a حرف العطف?",
+     "options": [
+      "إعراب تبعي",
+      "التوابع",
+      "عطف النسق",
+      "النعت / الصفة"
+     ],
+     "answer": 2,
+     "explanation": "عطف النسق specifically refers to the type of تبعية accomplished through a conjunction particle (حرف العطف), distinguishing it from other forms of تابع such as النعت."
+    }
+   ]
+  },
+  {
+   "title": "Fiqh 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "At what minimum threshold does zakāt become obligatory on silver?",
+     "options": [
+      "100 dirhams (~306 grams)",
+      "20 mithqāl (~87.5 grams)",
+      "5 wasaq",
+      "200 dirhams (~612 grams)"
+     ],
+     "answer": 3,
+     "explanation": "Zakāt on silver is obligatory at 200 dirhams, approximately 612 grams, at a rate of 2.5%."
+    },
+    {
+     "type": "concept",
+     "question": "What is the Aḥnāf position on zakāt for gold and silver jewelry?",
+     "options": [
+      "All gold and silver is zakātable including jewelry because it is نامي",
+      "Jewelry worn regularly is exempt, following the Shāfiʿī view",
+      "Only jewelry held with a trading intention is zakātable",
+      "Only jewelry above 20 mithqāl is zakātable"
+     ],
+     "answer": 0,
+     "explanation": "The Aḥnāf hold that gold and silver are inherently نامي (growth-bearing) and therefore zakātable in all forms including jewelry; they explicitly reject the Shāfiʿī exemption for regularly worn pieces."
+    },
+    {
+     "type": "concept",
+     "question": "What does Imam Abū Ḥanīfa hold regarding ʿUshr on agricultural produce?",
+     "options": [
+      "ʿUshr (10%) is due on all crops regardless of quantity",
+      "ʿUshr only applies to naturally irrigated crops",
+      "ʿUshr is only due if produce reaches 5 wasaq",
+      "ʿUshr only applies to crops that have a shelf life"
+     ],
+     "answer": 0,
+     "explanation": "Imam Abū Ḥanīfa holds that ʿUshr (10%) is due on all crops regardless of quantity, unlike the Ṣāḥibayn who require the produce to have shelf life and reach 5 wasaq."
+    },
+    {
+     "type": "vocab",
+     "question": "What does the term نامي mean in the context of zakātable wealth?",
+     "options": [
+      "Growth-bearing; an intrinsic quality that makes wealth zakātable",
+      "Land tax levied on kharājī agricultural land",
+      "Free-grazing; the condition describing livestock that qualifies for zakāt",
+      "Trade goods held with the intention of selling for profit"
+     ],
+     "answer": 0,
+     "explanation": "نامي means growth-bearing — an intrinsic quality of certain wealth, such as gold and silver, that makes it subject to zakāt regardless of the form it takes."
+    },
+    {
+     "type": "vocab",
+     "question": "What is خراج, and what is its relevance to ʿUshr?",
+     "options": [
+      "One-twentieth; the reduced rate when artificial irrigation is used",
+      "Land tax; kharājī land is exempt from ʿUshr",
+      "The zakāt rate on naturally irrigated crops",
+      "Free-grazing; the foundational condition for livestock zakāt"
+     ],
+     "answer": 1,
+     "explanation": "خراج is the land tax; land subject to kharāj is exempt from ʿUshr — the two levies do not combine on the same land."
+    }
+   ]
+  },
+  {
+   "title": "Tafseer 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "After Ibrāhīm (عليه السلام) completely fulfilled the divine كَلِمَات assigned to him, what was his reward?",
+     "options": [
+      "He was permitted to build the Kaʿbah as a sanctuary",
+      "He was given the title حنيف as a mark of distinction",
+      "His duʿāʾ for a prophet was answered immediately",
+      "He was made إمام للناس — leader for all people"
+     ],
+     "answer": 3,
+     "explanation": "Allah rewarded Ibrāhīm's complete fulfilment of the كَلِمَات by appointing him إمام للناس; the covenant explicitly excludes الظالمون."
+    },
+    {
+     "type": "concept",
+     "question": "What does سِبغة الله (the dye of Allāh) represent as a metaphor in this week's passage?",
+     "options": [
+      "The Kaʿbah's role as a place of security for all who enter",
+      "The duʿāʾ Ibrāhīm and Ismāʿīl made while building the Kaʿbah",
+      "Īmān that must manifest visibly in a Muslim's character and conduct",
+      "The divine trial that tests and reveals a person's true character"
+     ],
+     "answer": 2,
+     "explanation": "سِبغة الله is a metaphor for Īmān: just as dye visibly colors a garment, Islam must manifest outwardly in a Muslim's character and conduct."
+    },
+    {
+     "type": "concept",
+     "question": "Ibrāhīm and Ismāʿīl supplicated رَبَّنَا تَقَبَّلْ مِنَّا while building the Kaʿbah. What lesson does this model?",
+     "options": [
+      "That the Kaʿbah required divine confirmation before it could be used",
+      "That physical labor in worship is insufficient without accompanying duʿāʾ",
+      "That only prophets are authorized to build sacred sanctuaries",
+      "Humility before Allah even when performing a great act of worship"
+     ],
+     "answer": 3,
+     "explanation": "This supplication models humility even in great acts of worship — Ibrāhīm and Ismāʿīl were performing a monumental task yet still sought acceptance from Allah."
+    },
+    {
+     "type": "vocab",
+     "question": "What does the term مَثَابَة mean in reference to the Kaʿbah?",
+     "options": [
+      "A place people perpetually return to",
+      "A covenant that explicitly excludes the unjust",
+      "A divine trial that tests true character",
+      "A place of security and protection from harm"
+     ],
+     "answer": 0,
+     "explanation": "مَثَابَة means a place people perpetually return to; the Kaʿbah was established as مَثَابَة وأَمَن — a place of perpetual return and security."
+    },
+    {
+     "type": "vocab",
+     "question": "What does the verb كَتَمَ mean as used in this week's āyāt?",
+     "options": [
+      "To turn away from falsehood and devote oneself to Allah",
+      "To test or trial; used for the divine examination of Ibrāhīm",
+      "To conceal; used for scholars who hid the glad tidings of the Prophet ﷺ",
+      "To dye or color; the root behind the metaphor of سِبغة"
+     ],
+     "answer": 2,
+     "explanation": "كَتَمَ means to conceal; in this context it refers to scholars who hid the signs and glad tidings of the Prophet Muḥammad ﷺ despite knowing them."
+    }
+   ]
+  }
+ ]
+}
