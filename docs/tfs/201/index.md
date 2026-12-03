@@ -36,3 +36,4 @@ Tafseer Foundation Series 201
 | [Nov 21, 2026](2026-11-21.md) | Surah Al-Baqarah (Ayat 116) |
 | [Nov 26, 2026](2026-11-26.md) | Surah Al-Baqarah (Ayat 1) |
 | [Nov 28, 2026](2026-11-28.md) | Surah Al-Baqarah (Ayat 130) |
+| [Dec 01, 2026](2026-12-01.md) | Surah Al-Baqarah (Ayat 144) |
