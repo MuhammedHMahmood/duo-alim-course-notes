@@ -1,0 +1,201 @@
+{
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-06",
+ "sections": [
+  {
+   "title": "Nahw 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "التأكيد always takes the same i'rab as the word it confirms. What category of word does this make it?",
+     "options": [
+      "تابع (a follower word)",
+      "حال (a circumstantial expression)",
+      "مبتدأ (a subject)",
+      "خبر (a predicate)"
+     ],
+     "answer": 0,
+     "explanation": "التأكيد is a تابع — a follower word that depends on and mirrors the i'rab of its مؤكَّد rather than establishing its own grammatical position."
+    },
+    {
+     "type": "concept",
+     "question": "كلا and كلتا are restricted to emphasizing one specific grammatical number. Which number is that?",
+     "options": [
+      "Any number, depending on context",
+      "The plural only",
+      "The dual only",
+      "The singular only"
+     ],
+     "answer": 2,
+     "explanation": "كلا is used for the masculine dual and كلتا for the feminine dual; neither can be used for singular or plural nouns."
+    },
+    {
+     "type": "concept",
+     "question": "What is the defining feature of تأكيد لفظي, and when is it used?",
+     "options": [
+      "Repeating the exact word, sentence, or particle when the listener seems to doubt",
+      "Using كلا or كلتا to emphasize a dual noun",
+      "Using نفس or عين with an attached pronoun to match the مؤكَّد",
+      "Using أجمع followed by أكتع and its companions"
+     ],
+     "answer": 0,
+     "explanation": "تأكيد لفظي works by exact repetition of the original word or statement and is employed specifically when the listener appears to doubt or deny what was said."
+    },
+    {
+     "type": "vocab",
+     "question": "What is the Arabic grammatical term for the word that is being emphasized?",
+     "options": [
+      "المؤكَّد",
+      "التابع",
+      "التأكيد",
+      "المتبوع"
+     ],
+     "answer": 0,
+     "explanation": "المؤكَّد is the target word that التأكيد confirms; it is the emphasized item, while التأكيد is the emphasis word itself."
+    },
+    {
+     "type": "vocab",
+     "question": "What is تجزئة, and why does it matter in تأكيد معنوي?",
+     "options": [
+      "Agreement — matching gender and number with the مؤكَّد",
+      "Restriction — limiting كلا/كلتا to the dual",
+      "Repetition — the method used in تأكيد لفظي",
+      "Divisibility — a required condition for using كل and أجمع"
+     ],
+     "answer": 3,
+     "explanation": "تجزئة means divisibility; a noun must be divisible into parts for كل or أجمع to be used as its emphasis word."
+    }
+   ]
+  },
+  {
+   "title": "Tafseer 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "How long after the Prophet's ﷺ arrival in Madinah did the Qibla change, and what was notable about Allah's forewarning of it?",
+     "options": [
+      "2 years; the forewarning came through a dream rather than revelation",
+      "6–7 months; the forewarning was given only to the Sahabah, not the Prophet ﷺ",
+      "3 years; it was announced publicly to the whole community in advance",
+      "16–17 months; the forewarning was itself a miracle and a means of spiritual preparation"
+     ],
+     "answer": 3,
+     "explanation": "The Qibla changed after 16–17 months in Madinah, and Allah forewarned the Prophet ﷺ of the criticism that would follow — a miracle in itself that prepared him spiritually for the backlash."
+    },
+    {
+     "type": "concept",
+     "question": "What is the Qur'anic basis for the Muslim Ummah's role as witnesses over all nations on the Day of Resurrection?",
+     "options": [
+      "Responding to calamities with الاستِرْجَاع",
+      "Performing Sa'i between Safa and Marwa as a sha'irah of Allah",
+      "Being the first community to direct their prayer toward the Ka'bah",
+      "Being described as أُمَّة وَسَط — a just and balanced nation"
+     ],
+     "answer": 3,
+     "explanation": "The Qur'an calls the Muslim Ummah أُمَّة وَسَط, and this quality of justice and balance is precisely the basis for their testimony over all other nations on the Day of Resurrection."
+    },
+    {
+     "type": "concept",
+     "question": "What does الاستِرْجَاع entail, and what does Allah promise for those who observe it?",
+     "options": [
+      "Performing two rak'ahs of prayer, earning acceptance of one's supplications",
+      "Giving in sadaqah after a trial, earning increase in wealth",
+      "Reciting إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ upon calamity, earning blessings, mercy, and guidance",
+      "Fasting for three days after a loss, earning expiation of sins"
+     ],
+     "answer": 2,
+     "explanation": "الاستِرْجَاع is the act of reciting إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ when struck by calamity; Allah promises that it brings blessings, mercy, and guidance to the one who does so."
+    },
+    {
+     "type": "vocab",
+     "question": "What does البَرْزَخ refer to?",
+     "options": [
+      "The highest rank of martyrs in Paradise",
+      "The intermediate realm between death and the Day of Resurrection",
+      "The state of unconsciousness at the moment of death",
+      "The Day of Resurrection itself"
+     ],
+     "answer": 1,
+     "explanation": "البَرْزَخ is the intermediate realm in which souls reside after death and before resurrection; martyrs are described as alive and sustained by Allah within it."
+    },
+    {
+     "type": "vocab",
+     "question": "What does the term نَسْخ mean in Qur'anic sciences?",
+     "options": [
+      "Abrogation — the replacement of an earlier ruling with a later one",
+      "Concealing revealed knowledge from those who deserve it",
+      "A just and balanced quality befitting the Ummah",
+      "The symbols and rituals designated by Allah"
+     ],
+     "answer": 0,
+     "explanation": "نَسْخ means abrogation — a later divine ruling supersedes an earlier one, as occurred when the Qibla was changed from Bayt al-Maqdis to the Ka'bah."
+    }
+   ]
+  },
+  {
+   "title": "Fiqh 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "What is the current status of the Zakat category المُعَلَّفَة قُلُوبُهُم?",
+     "options": [
+      "Merged with the فِي سَبِيلِ اللَّهِ category by later scholars",
+      "Still operative and distributed to recent converts",
+      "Restricted to non-Muslim leaders only, per scholarly consensus",
+      "Suspended by ijma' al-Sahabah and no longer operative"
+     ],
+     "answer": 3,
+     "explanation": "The Sahabah reached consensus (ijma') to suspend the المُعَلَّفَة قُلُوبُهُم category after the Prophet ﷺ; it is not a valid channel for Zakat distribution today."
+    },
+    {
+     "type": "concept",
+     "question": "If Zakat is given in good faith in darkness to someone believed eligible, but who turns out to be ineligible (e.g., wealthy), what is Imam Abu Hanifah's ruling?",
+     "options": [
+      "It must be repeated to a valid recipient",
+      "It is treated as voluntary sadaqah, not Zakat",
+      "It counts only if the ineligible recipient returns the amount",
+      "It still counts as Zakat fulfilled"
+     ],
+     "answer": 3,
+     "explanation": "Imam Abu Hanifah and Imam Muhammad hold that good-faith giving with reasonable verification satisfies the Zakat obligation — the exception being one's own slave, which never counts regardless."
+    },
+    {
+     "type": "concept",
+     "question": "What happens to the obligation of Sadaqat al-Fitr if it is not paid on the day of Eid?",
+     "options": [
+      "It lapses after Eid, just as Qurbani does",
+      "It must be doubled if delayed beyond three days after Eid",
+      "It remains a standing obligation until paid and never lapses",
+      "It becomes a recommended act rather than obligatory after Eid"
+     ],
+     "answer": 2,
+     "explanation": "Unlike Qurbani, Sadaqat al-Fitr never becomes saqit (lapsed or cancelled); it stays obligatory until it is actually discharged, no matter how much time passes."
+    },
+    {
+     "type": "vocab",
+     "question": "Who is ابن السَّبِيل in the context of Zakat recipients?",
+     "options": [
+      "A slave who has contracted to purchase their own freedom",
+      "A traveler who has run out of funds away from home",
+      "A new Muslim whose heart is being won to Islam",
+      "A debtor who cannot repay what they owe"
+     ],
+     "answer": 1,
+     "explanation": "ابن السَّبِيل literally means 'son of the road' — a traveler stranded without funds far from home; they are eligible for Zakat to cover their immediate needs."
+    },
+    {
+     "type": "vocab",
+     "question": "What are حَاجَات أَصْلِيَّة, and what role do they play in Sadaqat al-Fitr?",
+     "options": [
+      "Basic essential needs whose value is excluded when determining if one has surplus for Sadaqat al-Fitr",
+      "The unit of measurement used to quantify the amount of Sadaqat al-Fitr due",
+      "The eight specific categories that may receive Zakat funds",
+      "The minimum threshold of wealth (nisab) one must exceed before Zakat becomes obligatory"
+     ],
+     "answer": 0,
+     "explanation": "حَاجَات أَصْلِيَّة are basic essential needs; wealth consumed by them is set aside, and only surplus beyond these needs triggers the obligation of Sadaqat al-Fitr."
+    }
+   ]
+  }
+ ]
+}
