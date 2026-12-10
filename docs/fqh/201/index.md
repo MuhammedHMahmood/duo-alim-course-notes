@@ -39,3 +39,4 @@ Fiqh 201
 | [Nov 28, 2026](2026-11-28.md) | Three main topics: (1) Zaka... |
 | [Dec 02, 2026](2026-12-02.md) | Two major topics: (1) the r... |
 | [Dec 05, 2026](2026-12-05.md) | Intention |
+| [Dec 09, 2026](2026-12-09.md) | Permitted exemptions from R... |
