@@ -1,0 +1,201 @@
+{
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-13",
+ "sections": [
+  {
+   "title": "Nahw 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "What is required for a Kalimah to become Kalam?",
+     "options": [
+      "The addition of a Harf (particle) to modify an Ism",
+      "The presence of a visible Fi'l (verb) in the utterance",
+      "Two words joined by Isnād, giving the listener complete information",
+      "Three words forming a complete grammatical structure"
+     ],
+     "answer": 2,
+     "explanation": "Kalam requires two words bonded by Isnād (predication), which delivers complete information to the listener — a single word alone, however meaningful, remains only a Kalimah."
+    },
+    {
+     "type": "concept",
+     "question": "In which situation does a Ghair Munsarif noun recover its Kasrah?",
+     "options": [
+      "When it functions as a Mubtada' (subject) in a nominal sentence",
+      "When it is Muḍāf or prefixed with Alif-Lam",
+      "When it appears in a Naṣb position governed by a verb",
+      "When it carries only one of the nine Asbab instead of two"
+     ],
+     "answer": 1,
+     "explanation": "Ghair Munsarif is blocked from Kasrah and Tanwīn by its causes, but that block is lifted when the noun is Muḍāf or has Alif-Lam, restoring normal Kasrah in the Jarr position."
+    },
+    {
+     "type": "concept",
+     "question": "How does the I'rab of اسم منقوص (Ism Manqūṣ) differ from اسم مقصور (Ism Maqṣūr) specifically in the Naṣb position?",
+     "options": [
+      "Both Ism Manqūṣ and Ism Maqṣūr show a visible Fatḥah in Naṣb",
+      "Ism Maqṣūr shows a visible Fatḥah in Naṣb; Ism Manqūṣ keeps Fatḥah hidden",
+      "Ism Manqūṣ shows a visible Fatḥah in Naṣb; Ism Maqṣūr keeps Fatḥah hidden",
+      "Both Ism Manqūṣ and Ism Maqṣūr keep Fatḥah hidden in Naṣb"
+     ],
+     "answer": 2,
+     "explanation": "Ism Manqūṣ ends in an original Yā' — its Fatḥah is visible in Naṣb (القاضيَ), whereas Ism Maqṣūr ends in Alif Maqṣūra which conceals all three I'rab signs, including Fatḥah."
+    },
+    {
+     "type": "vocab",
+     "question": "إسناد (Isnād) refers to which of the following?",
+     "options": [
+      "The process by which a noun's ending changes due to governing factors",
+      "The predication-bond that joins two words into a valid sentence",
+      "A particle that stands in place of a verb in an utterance",
+      "Morphological deviation from an assumed original word-pattern"
+     ],
+     "answer": 1,
+     "explanation": "Isnād is the predication-bond that links a subject and predicate (or equivalent pair), transforming two isolated Kalimahs into a complete, informative Kalam."
+    },
+    {
+     "type": "vocab",
+     "question": "Which Arabic term describes a noun that is partially declinable — taking Fatḥah instead of Kasrah in Jarr and never taking Tanwīn?",
+     "options": [
+      "عَدْل ('Adl)",
+      "معرب (Ma'rab)",
+      "اسم مقصور (Ism Maqṣūr)",
+      "غير منصرف (Ghair Munsarif)"
+     ],
+     "answer": 3,
+     "explanation": "غير منصرف (Ghair Munsarif) is the term for a noun that carries two of the nine Asbab, causing it to lose Kasrah (replaced by Fatḥah) and Tanwīn — hence 'partially declinable.'"
+    }
+   ]
+  },
+  {
+   "title": "Tafseer 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "According to Ka'b Al-Ahbar, what role do clouds play in relation to rain?",
+     "options": [
+      "They generate the winds that drive rain toward inhabited land",
+      "They store rain until the earth is ready to absorb it",
+      "They act as a sieve for the rain, preventing it from striking with destructive force",
+      "They reflect the sun's heat so that rain reaches the ground gently"
+     ],
+     "answer": 2,
+     "explanation": "Ka'b Al-Ahbar said clouds are a sieve for the rain — without them, the rain would fall with such force it would destroy everything it struck, illustrating Allah's vast mercy in this design."
+    },
+    {
+     "type": "concept",
+     "question": "What are the four foods declared forbidden in Ayah 173 of Surah Al-Baqarah?",
+     "options": [
+      "Carrion, blood, alcohol, and animals not dedicated to Allah",
+      "Carrion, pork, donkeys, and blood of animals",
+      "Blood, pork, predatory animals, and anything that died un-slaughtered",
+      "Carrion, blood, pork, and animals slaughtered for other than Allah"
+     ],
+     "answer": 3,
+     "explanation": "Ayah 173 specifically names Al-Maytah (carrion), blood, pork, and animals upon which a name other than Allah's was invoked at slaughter as the four forbidden categories."
+    },
+    {
+     "type": "concept",
+     "question": "How does Shaytan lead people into sin, according to the explanation of خطوات الشيطان (footsteps of Shaytan)?",
+     "options": [
+      "By tempting people with one major sin so they abandon all restraint at once",
+      "By making people doubt the fundamentals of faith before introducing other sins",
+      "By surrounding a person with sinful companions until resistance weakens",
+      "By beautifying sins incrementally, drawing people deeper step by step"
+     ],
+     "answer": 3,
+     "explanation": "The 'footsteps of Shaytan' captures his incremental method — he beautifies smaller sins first, then uses each step to draw the person further, never revealing the full path at once."
+    },
+    {
+     "type": "vocab",
+     "question": "What does الأنداد (Al-Andad) mean?",
+     "options": [
+      "Decisive, conclusive proofs used to establish belief",
+      "Those who disassociate from their followers on Judgment Day",
+      "Rivals or equals falsely set up alongside Allah",
+      "Animals subjected and subjugated by Allah's command"
+     ],
+     "answer": 2,
+     "explanation": "الأنداد are the rivals or equals that the Mushrikeen attributed to Allah — the term is used in Ayah 165 to describe those who loved these false rivals as they should love Allah."
+    },
+    {
+     "type": "vocab",
+     "question": "Which term describes the dire necessity that permits consuming otherwise forbidden food?",
+     "options": [
+      "الميتة (Al-Maytah)",
+      "الاضطرار (Al-Idtirar)",
+      "تبرَّأ (Tabarra'a)",
+      "البراهين (Al-Baraheen)"
+     ],
+     "answer": 1,
+     "explanation": "الاضطرار is the state of dire necessity — Ayah 173 permits the forbidden foods under it, provided one neither craves them nor consumes beyond the survival need."
+    }
+   ]
+  },
+  {
+   "title": "Fiqh 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "Which act completely voids I'tikaf, making Qada obligatory?",
+     "options": [
+      "Leaving the masjid briefly for a permitted necessity",
+      "Engaging in idle, frivolous speech inside the masjid",
+      "Sexual intercourse",
+      "Kissing or embracing one's spouse without ejaculation occurring"
+     ],
+     "answer": 2,
+     "explanation": "Sexual intercourse voids I'tikaf entirely regardless of when it occurs, and Qada becomes Wajib; touching or kissing is Haram but does not itself void I'tikaf unless ejaculation results."
+    },
+    {
+     "type": "concept",
+     "question": "Why does Eid al-Fitr moon sighting require stricter evidentiary standards than the sighting for Ramadan?",
+     "options": [
+      "Because of the financial incentive attached to Sadaqat al-Fitr",
+      "Because Eid falls after a month of fasting and mistakes are more likely",
+      "Because one witness is never sufficient in matters of worship",
+      "Because Eid prayer is Wajib and its time cannot be doubted"
+     ],
+     "answer": 0,
+     "explanation": "The financial incentive of Sadaqat al-Fitr — which becomes due upon the sighting — creates a potential motive for false testimony, so stricter evidence (two witnesses when the sky is obstructed; a certainty-producing group when clear) is required."
+    },
+    {
+     "type": "concept",
+     "question": "According to the Ahnaf, what are the three conditions for I'tikaf?",
+     "options": [
+      "Niyyah, ritual purity, and fasting for the full ten nights",
+      "Fasting, reciting Quran daily, and remaining in the masjid",
+      "Niyyah, fasting, and remaining in the masjid",
+      "Niyyah, remaining in the masjid, and refraining from all speech"
+     ],
+     "answer": 2,
+     "explanation": "The Ahnaf stipulate three conditions: Niyyah (intention), fasting, and staying inside the masjid — without all three, the I'tikaf is not valid."
+    },
+    {
+     "type": "vocab",
+     "question": "What is فِدية (Fidya)?",
+     "options": [
+      "Monetary compensation paid in place of fasting by those permanently unable to fast",
+      "Seclusion in the masjid undertaken with the intention of worship",
+      "A vow that makes an optional act obligatory upon oneself",
+      "The legal position adopted for issuing fatwa in the Hanafi school"
+     ],
+     "answer": 0,
+     "explanation": "Fidya is the monetary compensation that permanently incapable individuals — such as the extremely elderly — give in lieu of each missed fast, since they cannot make up the days through Qada."
+    },
+    {
+     "type": "vocab",
+     "question": "Which term refers to an extremely elderly person who is incapable of fasting?",
+     "options": [
+      "شيخ فاني (Shaykh Fani)",
+      "لَيَاني (Layani)",
+      "مفتى به (Mufta Bihi)",
+      "نذر (Nadhr)"
+     ],
+     "answer": 0,
+     "explanation": "شيخ فاني (Shaykh Fani) describes a person so advanced in age that fasting is beyond their physical capacity — they are exempt from fasting and give Fidya instead."
+    }
+   ]
+  }
+ ]
+}
