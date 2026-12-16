@@ -39,3 +39,4 @@ Nahw 201
 | [Dec 04, 2026](2026-12-04.md) | Al-Badal |
 | [Dec 07, 2026](2026-12-07.md) | Kalimah |
 | [Dec 11, 2026](2026-12-11.md) | The declinable noun |
+| [Dec 14, 2026](2026-12-14.md) | مرفوعات |
