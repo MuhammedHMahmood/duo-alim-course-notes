@@ -41,3 +41,4 @@ Fiqh 201
 | [Dec 05, 2026](2026-12-05.md) | Intention |
 | [Dec 09, 2026](2026-12-09.md) | Permitted exemptions from R... |
 | [Dec 12, 2026](2026-12-12.md) | Shurut |
+| [Dec 16, 2026](2026-12-16.md) | Rituals from Tawaf al-Qudum... |
