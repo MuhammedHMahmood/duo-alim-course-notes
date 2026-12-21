@@ -1,0 +1,201 @@
+{
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-20",
+ "sections": [
+  {
+   "title": "Nahw 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "When the فاعل is ظاهر (explicitly stated), how does the verb appear?",
+     "options": [
+      "It agrees with the فاعل in both number and gender",
+      "It is replaced by a ضمير مستتر",
+      "It takes a ضمة to signal agreement with the فاعل",
+      "It stays singular regardless of the فاعل's number"
+     ],
+     "answer": 3,
+     "explanation": "Even when the فاعل is dual or plural (e.g., قَامَ الزَّيْدَانِ), the verb remains singular; number agreement is carried by the ضمير مستتر embedded in the verb."
+    },
+    {
+     "type": "concept",
+     "question": "Under which condition may a نكرة (indefinite noun) serve as مبتدأ?",
+     "options": [
+      "When it is in the genitive case after a preposition",
+      "When it has a صفة, follows negation or interrogation, or its خبر is a fronted ظرف",
+      "When it immediately follows a definite noun",
+      "When the preceding verb is intransitive"
+     ],
+     "answer": 1,
+     "explanation": "A نكرة lacks the specificity normally required for مبتدأ, but a صفة, a preceding نفي/استفهام particle, or a fronted ظرف as خبر each supply the necessary qualification."
+    },
+    {
+     "type": "concept",
+     "question": "Which statement correctly describes when the خبر may be fronted for كان and إنَّ?",
+     "options": [
+      "إنَّ allows fronting in all cases; كان only when the خبر is a ظرف",
+      "Both كان and إنَّ allow their خبر to be fronted in all cases",
+      "Neither كان nor إنَّ allows their خبر to be fronted under any condition",
+      "كان allows fronting of its خبر in all cases; إنَّ only when the خبر is a ظرف"
+     ],
+     "answer": 3,
+     "explanation": "كان is more flexible and permits its خبر to precede it without restriction, whereas إنَّ only allows fronting when the خبر is a ظرف."
+    },
+    {
+     "type": "vocab",
+     "question": "نَائِب الْفَاعِل is best defined as:",
+     "options": [
+      "Agreement in number and gender between subject and predicate",
+      "The substitute subject that replaces the dropped فاعل in a passive sentence",
+      "A hidden pronoun embedded inside the verb",
+      "An intransitive verb that cannot take a direct object"
+     ],
+     "answer": 1,
+     "explanation": "نَائِب الْفَاعِل ('deputy of the فاعل') is the noun promoted to subject position when the فاعل is omitted in a passive construction."
+    },
+    {
+     "type": "vocab",
+     "question": "Which Arabic term describes a verb that cannot take a مفعول or be made passive?",
+     "options": [
+      "ضَمِير مُسْتَتِر",
+      "نَائِب الْفَاعِل",
+      "مُطَابَقَة",
+      "فِعْل لَازِم"
+     ],
+     "answer": 3,
+     "explanation": "فِعْل لَازِم (intransitive verb) does not pass its action to an object and therefore cannot form a passive construction; نَائِب الْفَاعِل can only arise from a فِعْل مُتَعَدٍّ."
+    }
+   ]
+  },
+  {
+   "title": "Fiqh 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "رَمَل (brisk walking) and اسْتِبَاح (uncovering the right shoulder) during the first three circuits of Tawaf are obligatory for:",
+     "options": [
+      "Men only",
+      "Both men and women during Tawaf al-Qudum",
+      "All pilgrims performing Hajj Ifrad",
+      "Women performing Tawaf al-Ziyarah only"
+     ],
+     "answer": 0,
+     "explanation": "Both رَمَل and اسْتِبَاح are acts exclusive to male pilgrims; women are entirely exempt from them in all forms of Tawaf."
+    },
+    {
+     "type": "concept",
+     "question": "What is the correct sequence of actions on Yawm al-Nahar (10th Dhul Hijjah)?",
+     "options": [
+      "Tawaf al-Ziyarah → Rami → Qurbani → Halaq",
+      "Halaq → Rami → Tawaf al-Ziyarah → Qurbani",
+      "Qurbani → Rami → Halaq → Tawaf al-Ziyarah",
+      "Rami → Qurbani → Halaq → Tawaf al-Ziyarah"
+     ],
+     "answer": 3,
+     "explanation": "The prescribed order is Rami first, then Qurbani, then Halaq, then Tawaf al-Ziyarah; a fatwa by Mufti Taqi Usmani permits proceeding to Halaq before confirmed Qurbani due to the Saudi government system."
+    },
+    {
+     "type": "concept",
+     "question": "Per the Hanafi position, if a pilgrim prays Maghrib on the road before reaching Muzdalifah, what must they do?",
+     "options": [
+      "They must offer a دَم as compensation",
+      "The prayer is valid and no further action is required",
+      "They must repeat Maghrib upon arriving at Muzdalifah",
+      "They must combine it with Isha at the same spot on the road"
+     ],
+     "answer": 2,
+     "explanation": "The Hanafi position requires Maghrib to be delayed and combined with Isha at Muzdalifah itself; praying it en route means it was performed outside its proper context and must be repeated."
+    },
+    {
+     "type": "vocab",
+     "question": "In the context of Hajj, دَم refers to:",
+     "options": [
+      "Standing at Arafat or Muzdalifah",
+      "A penalty sacrifice required for leaving out a Wajib",
+      "Brisk walking during the first three circuits of Tawaf",
+      "Complete shaving of the head on Yawm al-Nahar"
+     ],
+     "answer": 1,
+     "explanation": "دَم (literally 'blood') is the compensatory animal sacrifice a pilgrim must perform to atone for a missed or violated Wajib of Hajj."
+    },
+    {
+     "type": "vocab",
+     "question": "يَوْم النَّحْر refers to:",
+     "options": [
+      "The 9th of Dhul Hijjah — the Day of Standing at Arafat",
+      "The 12th of Dhul Hijjah — the final day of stoning",
+      "The day of arrival in Makkah for Tawaf al-Qudum",
+      "The 10th of Dhul Hijjah — the Day of Sacrifice"
+     ],
+     "answer": 3,
+     "explanation": "يَوْم النَّحْر (Day of Slaughter) is the 10th of Dhul Hijjah, Eid al-Adha, on which Rami, Qurbani, Halaq, and Tawaf al-Ziyarah are performed."
+    }
+   ]
+  },
+  {
+   "title": "Tafseer 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "The obligation of making a bequest (وَصِيَّة) to parents and relatives established in Al-Baqarah 180 was abrogated by:",
+     "options": [
+      "Ayatul Miras revealed in Surah An-Nisa",
+      "A later verse in Al-Baqarah that fixed the shares of relatives",
+      "Scholarly consensus after the Prophet's passing",
+      "A well-known hadith of the Prophet ﷺ declaring no bequest to heirs"
+     ],
+     "answer": 0,
+     "explanation": "Ayatul Miras in Surah An-Nisa assigned fixed inheritance shares to legal heirs, making a separate obligatory bequest to them unnecessary and thereby abrogating Al-Baqarah 180."
+    },
+    {
+     "type": "concept",
+     "question": "According to the Tafseer of Al-Baqarah 185, why was Ramadan specifically chosen as the month of fasting?",
+     "options": [
+      "It was the month of the first major battle in Islam",
+      "The Quran began to be revealed in this month",
+      "It contains Laylat al-Qadr, the holiest night of the year",
+      "The Prophet ﷺ began his prophethood in this month"
+     ],
+     "answer": 1,
+     "explanation": "The Quran is described as هُدًى, بَيِّنَات, and الْفُرْقَان, and its revelation began in Ramadan — this divine event is cited as the direct reason Ramadan was selected for the fast."
+    },
+    {
+     "type": "concept",
+     "question": "In Ayah 186, what is the significance of Allah responding directly without the usual command 'قُلْ' to the Prophet ﷺ?",
+     "options": [
+      "It indicates the verse was revealed separately from surrounding ayat",
+      "It is a grammatical feature indicating the verse was revealed in Makkah",
+      "It signals the immediacy of Allah's nearness and direct response to the caller",
+      "It shows the verse is addressed to angels rather than to the Prophet ﷺ"
+     ],
+     "answer": 2,
+     "explanation": "By bypassing the usual 'قُلْ' and answering directly, Allah signals His closeness and that du'a reaches Him without intermediary — a mark of special intimacy and responsiveness."
+    },
+    {
+     "type": "vocab",
+     "question": "الْفِدْيَة in the context of Ramadan fasting refers to:",
+     "options": [
+      "Expiation by feeding one poor person for each missed fast day",
+      "A bequest given to relatives before death",
+      "Humility of heart as a condition for accepted du'a",
+      "The criterion that distinguishes truth from falsehood"
+     ],
+     "answer": 0,
+     "explanation": "الْفِدْيَة is the expiation available for those who cannot fast and cannot make up missed days later; they feed one poor person for each day missed."
+    },
+    {
+     "type": "vocab",
+     "question": "The Quranic term الْفُرْقَان, used to describe the Quran in Al-Baqarah 185, means:",
+     "options": [
+      "The Night of Power in which revelation descended",
+      "Clear proofs and signs that establish the truth",
+      "The criterion that distinguishes truth from falsehood",
+      "Guidance sent down as a mercy for all of humanity"
+     ],
+     "answer": 2,
+     "explanation": "الْفُرْقَان comes from the root ف-ر-ق (to separate/distinguish) and describes the Quran's function as the definitive standard for telling right from wrong and truth from falsehood."
+    }
+   ]
+  }
+ ]
+}

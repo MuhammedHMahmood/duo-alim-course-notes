@@ -5,6 +5,7 @@ before you start, see the [weekly review](../index.md).
 
 | Week | Questions |
 |------|-----------|
+| [Week ending Dec 20, 2026](2026-12-20.md) | 15 |
 | [Week ending Dec 13, 2026](2026-12-13.md) | 15 |
 | [Week ending Dec 06, 2026](2026-12-06.md) | 15 |
 | [Week ending Nov 29, 2026](2026-11-29.md) | 15 |
