@@ -42,3 +42,4 @@ Tafseer Foundation Series 201
 | [Dec 10, 2026](2026-12-10.md) | Surah Al-Baqarah (Ayat 168) |
 | [Dec 12, 2026](2026-12-12.md) | Surah Al-Baqarah (Ayat 174) |
 | [Dec 17, 2026](2026-12-17.md) | Surah Al-Baqarah |
+| [Dec 19, 2026](2026-12-19.md) | Surah Al-Baqarah (Ayat 187) |
