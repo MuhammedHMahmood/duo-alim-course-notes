@@ -43,3 +43,4 @@ Fiqh 201
 | [Dec 12, 2026](2026-12-12.md) | Shurut |
 | [Dec 16, 2026](2026-12-16.md) | Rituals from Tawaf al-Qudum... |
 | [Dec 19, 2026](2026-12-19.md) | The farewell tawaf |
+| [Dec 23, 2026](2026-12-23.md) | Bab al-Jinayat |

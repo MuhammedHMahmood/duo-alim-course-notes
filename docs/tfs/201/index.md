@@ -44,3 +44,4 @@ Tafseer Foundation Series 201
 | [Dec 17, 2026](2026-12-17.md) | Surah Al-Baqarah |
 | [Dec 19, 2026](2026-12-19.md) | Surah Al-Baqarah (Ayat 187) |
 | [Dec 22, 2026](2026-12-22.md) | Surah Al-Baqarah (Ayat 196) |
+| [Dec 24, 2026](2026-12-24.md) | Surah Al-Baqarah (Ayat 200) |
