@@ -1,0 +1,201 @@
+{
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-27",
+ "sections": [
+  {
+   "title": "Nahw 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "Which type of مُنَادَى takes a Mansūb ending?",
+     "options": [
+      "Mufrad Ma'rifa",
+      "Mabnī 'alā al-Raf'",
+      "مُضَاف",
+      "Nakira Muayyana"
+     ],
+     "answer": 2,
+     "explanation": "The مُضَاف (Mudāf) and Nakira Ghair Muayyana are Mansūb, while Mufrad Ma'rifa and Nakira Muayyana are Mabnī 'alā al-Raf'."
+    },
+    {
+     "type": "concept",
+     "question": "When must a حَال precede its ذُو الْحَال?",
+     "options": [
+      "When the Zul-Hāl is Mansūb",
+      "When the Hāl is Ma'rifa",
+      "When the Hāl is derived from a verb of motion",
+      "When the Zul-Hāl is Nakira"
+     ],
+     "answer": 3,
+     "explanation": "When the Zul-Hāl is Nakira, the Hāl must come first; otherwise it cannot be distinguished from a Sifat."
+    },
+    {
+     "type": "concept",
+     "question": "What distinguishes Zarf Makān Mahdūd from Zarf Makān Mubham regarding the preposition فِي?",
+     "options": [
+      "Neither type requires فِي stated explicitly",
+      "Zarf Makān Mubham requires فِي stated explicitly and its noun is Majrūr",
+      "Both types require فِي stated explicitly",
+      "Zarf Makān Mahdūd requires فِي stated explicitly and its noun is Majrūr"
+     ],
+     "answer": 3,
+     "explanation": "Zarf Makān Mahdūd refers to a specific, defined place and requires فِي to be stated explicitly, making its noun Majrūr rather than Mansūb."
+    },
+    {
+     "type": "vocab",
+     "question": "What does اِشْتِغَال mean in Nahw?",
+     "options": [
+      "Shortening the مُنَادَى by dropping its final letter(s)",
+      "A verb 'occupied' with a pronoun referring to a fronted noun",
+      "A masdar used to confirm the meaning of its verb",
+      "Obligatory dropping of verb as an urgent warning"
+     ],
+     "answer": 1,
+     "explanation": "اِشْتِغَال describes the case where the verb is 'occupied' with a referring pronoun, making dropping the main verb obligatory."
+    },
+    {
+     "type": "vocab",
+     "question": "What is مَفْعُولٌ مَعَهُ?",
+     "options": [
+      "Adverbial object of cause or reason",
+      "Object of manner that confirms the verb",
+      "Comitative object — 'along with'",
+      "An adverb of place that is Mansūb"
+     ],
+     "answer": 2,
+     "explanation": "مَفْعُولٌ مَعَهُ is the comitative object expressing accompaniment ('along with'), and is Mansūb when 'Atf is blocked."
+    }
+   ]
+  },
+  {
+   "title": "Tafseer 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "What are the three options available to a muhrim forced to shave due to illness during Ihsar?",
+     "options": [
+      "Slaughter a camel, distribute food, or return to the Miqat",
+      "Fast ten days, feed ten poor people, or slaughter a goat",
+      "Fast three days, feed six poor people, or slaughter a sheep",
+      "Slaughter a sheep, pay Sadaqah, or perform an extra Tawaf"
+     ],
+     "answer": 2,
+     "explanation": "A muhrim forced to shave due to illness chooses between fasting three days, feeding six poor people, or slaughtering a sheep as the فِدْيَة ruling from these ayat."
+    },
+    {
+     "type": "concept",
+     "question": "Why did Allah specifically command all pilgrims to depart from Arafat in this passage?",
+     "options": [
+      "To extend the time allotted for du'a at Arafat",
+      "To require non-residents of Mecca to perform Tamattu'",
+      "To clarify the boundary between Arafat and Muzdalifah",
+      "To abolish the Quraysh's self-proclaimed exception of stopping at Muzdalifah"
+     ],
+     "answer": 3,
+     "explanation": "The Quraysh (al-Hums) refused to stand at Arafat and stopped at Muzdalifah instead; Allah's command abolished their claimed exception and required all pilgrims to stand at Arafat."
+    },
+    {
+     "type": "concept",
+     "question": "Which of the following is one of the three things forbidden once Ihram is entered with the intention of Hajj?",
+     "options": [
+      "الْإِحْصَار",
+      "خَلَاق",
+      "الْجِدَال",
+      "التَّمَتُّع"
+     ],
+     "answer": 2,
+     "explanation": "الْجِدَال (quarreling) is one of the three things forbidden in Ihram, alongside الرَّفَث (relations with spouse) and الْفُسُوق (all sins)."
+    },
+    {
+     "type": "vocab",
+     "question": "What does التَّمَتُّع refer to?",
+     "options": [
+      "The standing at Arafah on the 9th of Dhul Hijjah",
+      "The 11th, 12th, and 13th of Dhul Hijjah",
+      "Being prevented from completing Hajj or Umrah",
+      "Performing Umrah in the Hajj months, exiting Ihram, then re-entering for Hajj"
+     ],
+     "answer": 3,
+     "explanation": "التَّمَتُّع is the form of Hajj where one performs Umrah during the Hajj months, exits Ihram, then re-enters Ihram for Hajj; it requires a sacrifice."
+    },
+    {
+     "type": "vocab",
+     "question": "What is الْحُمْس?",
+     "options": [
+      "The expiation owed by one prevented from completing Hajj",
+      "The share or portion in the Hereafter",
+      "The 11th, 12th, and 13th of Dhul Hijjah",
+      "A name the Quraysh gave themselves to justify not standing at Arafat"
+     ],
+     "answer": 3,
+     "explanation": "الْحُمْس was the name the Quraysh gave themselves; they used this self-proclaimed status to justify stopping at Muzdalifah rather than standing at Arafat."
+    }
+   ]
+  },
+  {
+   "title": "Fiqh 201",
+   "questions": [
+    {
+     "type": "concept",
+     "question": "What is the penalty level of دَم in the three-tier Jinayat structure?",
+     "options": [
+      "Half Sa' of wheat or one Sa' of dates",
+      "One goat or one-seventh of a cow or camel",
+      "A full cow or camel",
+      "Three days of fasting"
+     ],
+     "answer": 1,
+     "explanation": "دَم is the intermediate penalty, consisting of one goat or one-seventh of a cow or camel; صَدَقَة is the minor level and بَدَنَة is the major level."
+    },
+    {
+     "type": "concept",
+     "question": "What is the ruling on sexual relations before Wuquf al-Arafah?",
+     "options": [
+      "The Hajj is nullified; the pilgrim must complete remaining rites and perform Qada the following year",
+      "The pilgrim pays a بَدَنَة and must redo only the Tawaf",
+      "The pilgrim pays a دَم and the Hajj remains valid",
+      "The pilgrim fasts ten days and the Hajj is otherwise valid"
+     ],
+     "answer": 0,
+     "explanation": "Sexual relations before Wuquf al-Arafah renders the Hajj فَاسِد (nullified); the pilgrim must complete all remaining rites and then perform Qada the following year."
+    },
+    {
+     "type": "concept",
+     "question": "What happens to a pilgrim who leaves four or more circuits of Tawaf al-Ziyarah incomplete?",
+     "options": [
+      "They must fast seven days as expiation",
+      "They must pay a دَم penalty and their Hajj is otherwise valid",
+      "They remain in a permanent state of Ihram until they return and complete the Tawaf",
+      "Their Hajj is nullified and must be repeated the following year"
+     ],
+     "answer": 2,
+     "explanation": "Leaving four or more circuits of Tawaf al-Ziyarah incomplete means the pilgrim remains in Ihram permanently and cannot exit until they return to Mecca and finish the circuits."
+    },
+    {
+     "type": "vocab",
+     "question": "What does جِنَايَات mean in Hajj Fiqh?",
+     "options": [
+      "Major sins that invalidate all acts of worship",
+      "The obligatory rites of Hajj that cannot be omitted",
+      "The recommended acts performed during Tawaf",
+      "Acts permissible outside Ihram that become forbidden within it, carrying penalties"
+     ],
+     "answer": 3,
+     "explanation": "جِنَايَات are acts normally permitted that become prohibited once a person enters Ihram; committing them carries the structured penalties of صَدَقَة, دَم, or بَدَنَة."
+    },
+    {
+     "type": "vocab",
+     "question": "What does بَدَنَة mean?",
+     "options": [
+      "Intermediate penalty: one goat",
+      "A penalty assessed by two qualified valuers",
+      "Major penalty: a full cow or camel",
+      "Minor penalty: half Sa' of wheat"
+     ],
+     "answer": 2,
+     "explanation": "بَدَنَة is the major tier of the three-tier penalty structure, consisting of a full cow or camel, applied for the most serious Jinayat violations."
+    }
+   ]
+  }
+ ]
+}
