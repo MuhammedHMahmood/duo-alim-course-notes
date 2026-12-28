@@ -5,6 +5,7 @@ then test yourself with the [weekly quiz](quiz/index.md).
 
 | Week |
 |------|
+| [Week ending Dec 27, 2026](2026-12-27.md) |
 | [Week ending Dec 20, 2026](2026-12-20.md) |
 | [Week ending Dec 13, 2026](2026-12-13.md) |
 | [Week ending Dec 06, 2026](2026-12-06.md) |
