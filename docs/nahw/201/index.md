@@ -41,3 +41,4 @@ Nahw 201
 | [Dec 11, 2026](2026-12-11.md) | The declinable noun |
 | [Dec 14, 2026](2026-12-14.md) | مرفوعات |
 | [Dec 21, 2026](2026-12-21.md) | Friday |
+| [Dec 28, 2026](2026-12-28.md) | The specifier |
